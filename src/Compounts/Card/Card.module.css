@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ .card {
+  width: 340px;            
+  border: 1px solid #e9ecef;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fff;
+  transition: transform 0.25s, box-shadow 0.25s;
+  gap: 60px 32px;  
+  margin-bottom: 60px;
+
+}
+
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.imgBox img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  display: block;
+}
+
+.imgBox img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s;
+}
+
+.card:hover .imgBox img {
+  transform: scale(1.06);
+}
+
+.body {
+  padding: 16px;
+  text-align: center;
+}
+
+.name {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.price {
+  color: #6c757d;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #212529;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn:hover {
+  background: rgb(116, 17, 17);
+}
